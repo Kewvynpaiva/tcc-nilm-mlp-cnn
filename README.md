@@ -44,7 +44,7 @@ Eles podem ser regenerados com os arquivos da pasta `plecs/` ou baixados em: *(i
 ## Como citar
 
 PAIVA, K. C. *Código-fonte do TCC: comparação entre redes MLP e CNN 1D para identificação
-não intrusiva de cargas elétricas*. 2026. Disponível em: <inserir URL>.
+não intrusiva de cargas elétricas*. 2026. Disponível em: <[inserir URL](https://github.com/Kewvynpaiva/tcc-nilm-mlp-cnn)>.
 
 ## Licença
 
