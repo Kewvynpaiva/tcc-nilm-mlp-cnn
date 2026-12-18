@@ -39,7 +39,7 @@ A semente aleatória é fixa (`RANDOM_SEED = 42`). Os tempos de treinamento depe
 ## Dados
 
 Cada sinal simulado tem 1 s e 250.000 amostras, por isso os CSVs não estão no repositório.
-Eles podem ser regenerados com os arquivos da pasta `plecs/` ou baixados em: *(inserir link)*.
+Eles podem ser regenerados com os arquivos da pasta `plecs/`.
 
 ## Como citar
 
